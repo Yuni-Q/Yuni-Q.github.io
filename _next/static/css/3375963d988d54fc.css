@@ -1,0 +1,1 @@
+@keyframes news-stage-in{0%{opacity:0;transform:translateY(-.75rem) scale(.92)}}@keyframes news-stage-left{to{transform:scaleX(0)}}.news-stage{animation:news-stage-in .2s ease-out both}.news-stage__left{transform-origin:left;animation:news-stage-left linear both}@media (prefers-reduced-motion:reduce){.news-stage{animation:none}}

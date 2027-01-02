@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>여행 일정</title>
+<meta name="description" content="여행 일정표 모음.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/favicon2.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1f0f1a);--ink:light-dark(#34101f,#ffeee6);--soft:light-dark(#76485a,#d9afb0);
+--line:light-dark(#f0d3c8,#4d2a3b);--red:light-dark(#c93622,#ff8a70);--teal:light-dark(#00707c,#6fd3da);
+--sky1:light-dark(#ff9d84,#43163a);--sky2:light-dark(#ffe3d2,#c4553d);
+--far:light-dark(#f3b8ae,#7d3346);--mid:light-dark(#d995a0,#5a2440);--snow:light-dark(#ffffff,#1f0f1a);
+--stone:light-dark(#b58a99,#4a2238);--stone2:light-dark(#94687c,#34152a);--roof:light-dark(#4a1a33,#1a0813);--sun:light-dark(#fff6df,#ffd9a8);
+--deep:light-dark(#5a1e3c,#38142a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+h1{font-family:Hahmlet,"Apple SD Gothic Neo",serif;font-weight:700;font-size:clamp(21px,2.6vw,30px);line-height:1.15;margin:0;align-self:center}
+.in{max-width:760px;margin:auto;padding-inline:max(2vw,14px)}
+header{background:linear-gradient(90deg,var(--sky2),var(--sky1))}
+header .in{display:flex;align-items:end;justify-content:space-between;gap:16px;height:64px}
+header svg{flex:none;height:60px;width:128px;display:block}
+ul{list-style:none;margin:20px 0;padding:0}
+li{border-bottom:1px solid var(--line)}
+li a{display:block;padding:14px 12px;border-radius:8px;color:inherit;text-decoration:none}
+li a:hover{background:var(--line)}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+b{display:block;font-size:18px;font-weight:600}
+small{font-size:14px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>여행 일정</h1>
+<svg viewBox="0 0 250 152" role="img" aria-label="나란히 걷는 세 어른" preserveAspectRatio="xMaxYMax meet"><defs><symbol id="p" viewBox="0 0 80 150" overflow="visible">
+<ellipse cx="44" cy="147" rx="36" ry="5" fill="var(--stone)" opacity=".35"/>
+<path d="M28 112h10v32H24q0-6 4-7zM44 112h10v25q5 2 5 7H44z" fill="var(--roof)"/>
+<path d="M40 44c-18 0-25 16-27 38l-3 36q30 8 60 0l-3-36c-2-22-9-38-27-38z" fill="currentColor"/>
+<path d="M40 44c18 0 25 16 27 38l3 36q-10 3-20 4c4-30 3-60-10-78z" fill="#000" opacity=".16"/>
+<path d="M12 78q28 7 56 0M11 98q29 7 58 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2.5"/>
+<circle cx="40" cy="28" r="15" fill="#f7cdb4"/>
+<g fill="#4b3440"><circle cx="27" cy="22" r="8"/><circle cx="33" cy="13" r="9"/><circle cx="45" cy="12" r="9"/><circle cx="53" cy="21" r="8"/><circle cx="25" cy="31" r="5"/><circle cx="55" cy="30" r="5"/></g>
+<path d="M34 29q2-3 4 0M43 29q2-3 4 0M37 35q3.500 3 7 0" fill="none" stroke="#5a2a30" stroke-width="1.800" stroke-linecap="round"/>
+<path d="M25 42q15 9 30 0l2 8q-17 9-34 0z" fill="#fff4e6"/>
+</symbol></defs>
+<use href="#p" x="0" y="4" width="80" height="146" color="#c93622"/><use href="#p" x="82" y="0" width="84" height="150" color="#7a3f8f"/><use href="#p" x="168" y="4" width="80" height="146" color="#00808c"/></svg></div></header>
+<main class="in">
+<ul>
+<li><a href="/trip/2027-01-seongnam/"><b>성남 1월 1일부터 1월 3일</b><small>2027년, 대중교통으로 다니는 2박 3일</small></a></li>
+<li><a href="/trip/2025-09-sydney/"><b>시드니 9월 29일부터 10월 4일</b><small>2025년, 오페라 하우스와 본다이 해안 산책</small></a></li>
+<li><a href="/trip/2024-12-tokyo/"><b>도쿄 12월 18일부터 12월 22일</b><small>2024년, 해리포터 스튜디오와 크리스마스 마켓</small></a></li>
+<li><a href="/trip/2024-07-nhatrang/"><b>나트랑 7월 4일부터 7월 8일</b><small>2024년, 빈펄 럭셔리와 시내 투어</small></a></li>
+<li><a href="/trip/2023-12-bali/"><b>발리 12월 28일부터 1월 1일</b><small>2023년, 우붓 요가와 짐바란 리조트</small></a></li>
+<li><a href="/trip/2023-09-la/"><b>LA 9월 27일부터 10월 13일</b><small>2023년, 조슈아트리와 라스베이거스, 샌프란시스코까지 17일</small></a></li>
+</ul>
+</main>
+</body>
+</html>

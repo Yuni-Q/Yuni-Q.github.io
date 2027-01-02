@@ -1,0 +1,184 @@
+{
+ "bang": {
+  "music": 11,
+  "place": [
+   66,
+   44
+  ]
+ },
+ "bohnanza": {
+  "music": 11,
+  "place": [
+   33,
+   11
+  ]
+ },
+ "catan": {
+  "music": 33,
+  "place": [
+   33,
+   22
+  ]
+ },
+ "chess": {
+  "music": 22,
+  "place": [
+   66,
+   55
+  ]
+ },
+ "dalmuti": {
+  "music": 11,
+  "place": [
+   33,
+   22
+  ]
+ },
+ "dixit": {
+  "music": 22,
+  "place": [
+   11,
+   22
+  ]
+ },
+ "halli-galli": {
+  "music": 33,
+  "place": [
+   44,
+   22
+  ]
+ },
+ "indian-holdem": {
+  "music": 11,
+  "place": [
+   11,
+   22
+  ]
+ },
+ "janggi": {
+  "music": 55,
+  "place": [
+   22,
+   11
+  ]
+ },
+ "las-vegas": {
+  "place": [
+   11,
+   22
+  ],
+  "music": 33
+ },
+ "mahe": {
+  "place": [
+   33,
+   22
+  ],
+  "music": 22
+ },
+ "manhattan": {
+  "music": 33,
+  "place": [
+   33,
+   11
+  ]
+ },
+ "no-thanks": {
+  "music": 22,
+  "place": [
+   33,
+   22
+  ]
+ },
+ "omok": {
+  "music": 11,
+  "place": [
+   22,
+   11
+  ]
+ },
+ "othello": {
+  "music": 44,
+  "place": [
+   33,
+   22
+  ]
+ },
+ "quoridor": {
+  "music": 11,
+  "place": [
+   11,
+   33
+  ]
+ },
+ "rummikub": {
+  "music": 33,
+  "place": [
+   11,
+   33
+  ]
+ },
+ "seven-wonders": {
+  "music": 33,
+  "place": [
+   55,
+   44
+  ]
+ },
+ "seven-wonders-duel": {
+  "music": 44,
+  "place": [
+   44,
+   33
+  ]
+ },
+ "skull-king": {
+  "music": 33,
+  "place": [
+   22,
+   33
+  ]
+ },
+ "splendor": {
+  "music": 11,
+  "place": [
+   22,
+   11
+  ]
+ },
+ "splendor-duel": {
+  "music": 11,
+  "place": [
+   66,
+   55
+  ]
+ },
+ "texas-holdem": {
+  "place": [
+   33,
+   11
+  ],
+  "music": 33
+ },
+ "uno": {
+  "music": 33,
+  "place": [
+   22,
+   11
+  ]
+ },
+ "wandering-towers": {
+  "music": 22,
+  "place": [
+   33,
+   11
+  ]
+ },
+ "yacht-dice": {
+  "place": [
+   33,
+   11
+  ],
+  "music": 11
+ }
+}
